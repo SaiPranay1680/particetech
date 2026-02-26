@@ -1,40 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-    <style>
-        header {
-            background-color: #333;
-            color: white;
-            padding: 1rem;
-            text-align: center;
-        }
-        header h1 {
-            margin: 0;
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Welcome to My Website</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#services">Services</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <p>Welcome to Full Stack Website</p>
-        <button onclick="alert('you clicked me')">Click me</button>
-    </main>
+  <style>
+    .box {
+      background: lightblue;
+      padding: 20px;
+    }
 
-    <footer>
-        <p>&copy; 2024 My Website. All rights reserved.</p>
-    </footer>
+    @media (max-width: 600px) {
+      .box {
+        background: lightcoral;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">Resize screen</div>
 </body>
 </html>
